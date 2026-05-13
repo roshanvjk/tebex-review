@@ -1,0 +1,9 @@
+{
+  "reviews": [
+    {
+      "customer_name": "Example Customer",
+      "text": "Short review text here.",
+      "rating": 5
+    }
+  ]
+}
